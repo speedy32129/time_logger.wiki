@@ -1,0 +1,1 @@
+The option to allow only one time logger or many for the same user configurable by the administrator.
